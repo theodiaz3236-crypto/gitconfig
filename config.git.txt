@@ -1,1 +1,19 @@
-esta es una prueba
+Configuración de git
+git config --global user.email "theo.diaz3236@gmail.com"
+  git config --global user.name "Theo"
+
+Configuración de autentificación.
+Ejecutar en power shell como administrador
+>> winget install --id GitHub.cli
+
+Cambiar el nombre de la rama principal de master a main
+git status
+
+git branch -M main
+
+git status
+git branch
+git config --global init.defaultBranch main
+git branch -> ¿Qué tengo aquí?
+git branch -r -> ¿Qué hay en la nube?
+git branch -a -> Muéstramelo todo.
